@@ -1,0 +1,21 @@
+{
+  "name": "ingrid-staal-ceo-reset",
+  "owner": {
+    "name": "Ingrid Staal"
+  },
+  "metadata": {
+    "description": "CEO Reset & Roadmap van Ingrid Staal",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ceo-reset",
+      "source": "./plugins/ceo-reset",
+      "description": "CEO Reset & Roadmap: kijk eerlijk terug op je jaar en bouw de roadmap voor je nieuwe jaar (@ceo-reset). Daarna maak je in een nieuw gesprek je uitgebreide jaarverslag (@jaarverslag).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ingrid Staal"
+      }
+    }
+  ]
+}
